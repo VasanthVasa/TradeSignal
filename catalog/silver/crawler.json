@@ -1,0 +1,172 @@
+{
+    "Crawler": {
+        "Name": "TradeSignal-Silver-Crawler",
+        "Role": "AWSGlueServiceRole-TradeSignal",
+        "Targets": {
+            "S3Targets": [
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/stock_prices/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/market_benchmark/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/insider_transactions/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/institutional_holdings/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/submission/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/reportingowner/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/nonderiv_trans/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/nonderiv_holding/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/deriv_trans/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/deriv_holding/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/footnotes/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/owner_signature/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_13f/submission/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_13f/coverpage/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_13f/summarypage/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_13f/othermanager/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_13f/othermanager2/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_13f/signature/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/sec_13f/infotable/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/stock_security_inventory/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/sec_company_tickers_raw/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/sec_company_tickers_exchange_raw/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/sec_cik_ticker_mapping/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_frequency_inventory/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/openfigi_raw_candidates/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_unmatched/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_ticker_candidates/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_master_mapping/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_mapping_coverage/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_provisional_price_mapping/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_unresolved_mapping/",
+                    "Exclusions": []
+                }
+            ],
+            "JdbcTargets": [],
+            "MongoDBTargets": [],
+            "DynamoDBTargets": [],
+            "CatalogTargets": [],
+            "DeltaTargets": [],
+            "IcebergTargets": [],
+            "HudiTargets": [],
+            "LineageTargets": []
+        },
+        "DatabaseName": "tradesignal_silver",
+        "Description": "TradeSignal historical Parquet catalog",
+        "Classifiers": [],
+        "RecrawlPolicy": {
+            "RecrawlBehavior": "CRAWL_EVERYTHING"
+        },
+        "SchemaChangePolicy": {
+            "UpdateBehavior": "UPDATE_IN_DATABASE",
+            "DeleteBehavior": "LOG"
+        },
+        "LineageConfiguration": {
+            "CrawlerLineageSettings": "DISABLE"
+        },
+        "State": "READY",
+        "CrawlElapsedTime": 0,
+        "CreationTime": "2026-12-06T09:00:06+00:00",
+        "LastUpdated": "2026-12-06T09:00:06+00:00",
+        "LastCrawl": {
+            "Status": "SUCCEEDED",
+            "LogGroup": "/aws-glue/crawlers",
+            "LogStream": "TradeSignal-Silver-Crawler",
+            "MessagePrefix": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+            "StartTime": "2026-12-06T09:00:53+00:00"
+        },
+        "Version": 1,
+        "Configuration": "{\"Version\":1.0,\"CrawlerOutput\":{\"Partitions\":{\"AddOrUpdateBehavior\":\"InheritFromTable\"}}}",
+        "LakeFormationConfiguration": {
+            "UseLakeFormationCredentials": false,
+            "AccountId": ""
+        }
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "Name": "TradeSignal-Bronze-ZIP-Extraction",
+    "Command": {
+        "Name": "pythonshell",
+        "ScriptLocation": "s3://aws-glue-assets-061945165695-us-east-2/scripts/TradeSignal-Bronze-ZIP-Extraction.py",
+        "PythonVersion": "3.9"
+    },
+    "GlueVersion": "3.0",
+    "WorkerType": null,
+    "NumberOfWorkers": null,
+    "Timeout": 120,
+    "MaxRetries": 0
+}

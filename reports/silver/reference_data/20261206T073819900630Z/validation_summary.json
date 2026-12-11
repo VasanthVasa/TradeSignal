@@ -1,0 +1,340 @@
+{
+  "run_id": "20261206T073819900630Z",
+  "job_name": "TradeSignal-Silver-ReferenceData",
+  "spark_version": "3.5.4-amzn-0",
+  "status": "PASSED_WITH_WARNINGS",
+  "source_inventory": {
+    "company_tickers.json": {
+      "bytes": 792263,
+      "status": "AVAILABLE"
+    },
+    "company_tickers_exchange.json": {
+      "bytes": 519514,
+      "status": "AVAILABLE"
+    },
+    "cusip_ticker_mapping.csv": {
+      "bytes": 2842121,
+      "status": "AVAILABLE"
+    },
+    "cusip_ambiguous_mapping.csv": {
+      "bytes": 92957,
+      "status": "AVAILABLE"
+    },
+    "cusip_unmatched.csv": {
+      "bytes": 4348355,
+      "status": "AVAILABLE"
+    },
+    "unique_cusips.csv": {
+      "bytes": 1943186,
+      "status": "AVAILABLE"
+    },
+    "openfigi_raw_responses.jsonl": {
+      "bytes": 15629670,
+      "status": "AVAILABLE"
+    }
+  },
+  "datasets": {
+    "stock_security_inventory": {
+      "source_rows": 13405,
+      "output_rows": 13405,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/stock_security_inventory/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 149980,
+        "mib": 0.143
+      }
+    },
+    "sec_company_tickers_raw": {
+      "source_rows": 10348,
+      "output_rows": 10348,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/sec_company_tickers_raw/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 399000,
+        "mib": 0.3805
+      }
+    },
+    "sec_company_tickers_exchange_raw": {
+      "source_rows": 10348,
+      "output_rows": 10348,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/sec_company_tickers_exchange_raw/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 401953,
+        "mib": 0.3833
+      }
+    },
+    "sec_cik_ticker_mapping": {
+      "source_rows": 10348,
+      "output_rows": 10348,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/sec_cik_ticker_mapping/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 341505,
+        "mib": 0.3257
+      }
+    },
+    "cusip_frequency_inventory": {
+      "source_rows": 141566,
+      "output_rows": 141566,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_frequency_inventory/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 1101806,
+        "mib": 1.0508
+      }
+    },
+    "openfigi_raw_candidates": {
+      "source_rows": 20240,
+      "output_rows": 20240,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/openfigi_raw_candidates/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 1183375,
+        "mib": 1.1286
+      }
+    },
+    "cusip_unmatched": {
+      "source_rows": 121658,
+      "output_rows": 121658,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_unmatched/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 951201,
+        "mib": 0.9071
+      }
+    },
+    "cusip_ticker_candidates": {
+      "source_rows": 20240,
+      "output_rows": 20240,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_ticker_candidates/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 345152,
+        "mib": 0.3292
+      }
+    },
+    "cusip_master_mapping": {
+      "source_rows": 141566,
+      "output_rows": 141566,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_master_mapping/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 1577302,
+        "mib": 1.5042
+      }
+    },
+    "cusip_mapping_coverage": {
+      "source_rows": 5,
+      "output_rows": 5,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_mapping_coverage/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 2274,
+        "mib": 0.0022
+      }
+    },
+    "cusip_provisional_price_mapping": {
+      "source_rows": 9437,
+      "output_rows": 9437,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_provisional_price_mapping/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 305531,
+        "mib": 0.2914
+      }
+    },
+    "cusip_unresolved_mapping": {
+      "source_rows": 132129,
+      "output_rows": 132129,
+      "row_reconciliation": "PASSED",
+      "path": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_unresolved_mapping/",
+      "storage": {
+        "parquet_files": 1,
+        "bytes": 1182006,
+        "mib": 1.1272
+      }
+    }
+  },
+  "warnings": [
+    "Historical security identity and event-date price matching remain unverified",
+    "Unmatched and ambiguous securities require separate analytical treatment"
+  ],
+  "validation": {
+    "cusip_master": {
+      "unique_key_validation": "PASSED",
+      "mapping_overlap_validation": "PASSED",
+      "missing_mapping_keys": 0,
+      "unexpected_mapping_keys": 0,
+      "unmatched_weight_mismatches": 0,
+      "holding_weight_reconciliation": "PASSED",
+      "statistics": {
+        "master_rows": 141566,
+        "unique_cusips": 141566,
+        "holding_rows": 123827162
+      }
+    },
+    "overall_holding_reconciliation": {
+      "valid_format_holding_rows": 123827162,
+      "invalid_format_holding_rows": 185306,
+      "total_holding_rows": 124012468,
+      "status": "PASSED"
+    }
+  },
+  "coverage": {
+    "mapping_distribution": [
+      {
+        "mapping_status": "SINGLE_CANDIDATE_WITH_PRICE_HISTORY",
+        "unique_cusips": 9437,
+        "holding_rows": 87776653,
+        "unique_cusip_percentage": 6.6661,
+        "valid_holding_percentage": 70.8864,
+        "all_holding_percentage": 70.7805
+      },
+      {
+        "mapping_status": "UNMATCHED",
+        "unique_cusips": 121658,
+        "holding_rows": 32917266,
+        "unique_cusip_percentage": 85.9373,
+        "valid_holding_percentage": 26.5832,
+        "all_holding_percentage": 26.5435
+      },
+      {
+        "mapping_status": "SINGLE_CANDIDATE_NO_PRICE_HISTORY",
+        "unique_cusips": 10140,
+        "holding_rows": 1853465,
+        "unique_cusip_percentage": 7.1627,
+        "valid_holding_percentage": 1.4968,
+        "all_holding_percentage": 1.4946
+      },
+      {
+        "mapping_status": "AMBIGUOUS_ONE_PRICE_CANDIDATE",
+        "unique_cusips": 327,
+        "holding_rows": 1276917,
+        "unique_cusip_percentage": 0.231,
+        "valid_holding_percentage": 1.0312,
+        "all_holding_percentage": 1.0297
+      },
+      {
+        "mapping_status": "AMBIGUOUS_NO_PRICE_HISTORY",
+        "unique_cusips": 4,
+        "holding_rows": 2861,
+        "unique_cusip_percentage": 0.0028,
+        "valid_holding_percentage": 0.0023,
+        "all_holding_percentage": 0.0023
+      }
+    ],
+    "summary": {
+      "cusips_with_any_mapping": 19908,
+      "holding_rows_with_any_mapping": 90909896,
+      "provisional_price_matched_cusips": 9437,
+      "provisional_price_matched_holding_rows": 87776653,
+      "ambiguous_one_price_candidate_cusips": 327,
+      "ambiguous_one_price_candidate_holding_rows": 1276917,
+      "unique_provisional_tickers": 9437,
+      "total_valid_format_cusips": 141566,
+      "total_valid_format_holding_rows": 123827162,
+      "invalid_format_holding_rows": 185306,
+      "total_holding_rows": 124012468,
+      "any_mapping_unique_coverage_percent": 14.0627,
+      "any_mapping_holding_coverage_percent": 73.3071,
+      "provisional_unique_coverage_percent": 6.6661,
+      "provisional_valid_holding_coverage_percent": 70.8864,
+      "provisional_all_holding_coverage_percent": 70.7805,
+      "historically_verified_mapping_count": 0,
+      "coverage_interpretation": "Candidate ticker availability only. Not verified historical security identity or event-date price coverage."
+    }
+  },
+  "source_inventory_summary": {
+    "expected_files": 7,
+    "validated_files": 7,
+    "total_bytes": 26168066,
+    "total_mib": 24.9558,
+    "status": "PASSED"
+  },
+  "stock_price_inventory": {
+    "unique_tickers": 13405,
+    "total_price_records": 28380310,
+    "earliest_price_date": "1962-01-02",
+    "latest_price_date": "2026-12-03"
+  },
+  "sec_reference_statistics": {
+    "unique_cik_ticker_pairs": 10348,
+    "unique_ciks": 7956,
+    "unique_tickers": 10348,
+    "pairs_with_price_history": 7061,
+    "tickers_with_price_history": 7061,
+    "ciks_with_multiple_tickers": 1423,
+    "tickers_with_multiple_ciks": 0
+  },
+  "cusip_inventory_statistics": {
+    "rows": 141566,
+    "unique_cusips": 141566,
+    "holding_rows": 123827162,
+    "invalid_inventory_rows": 0
+  },
+  "openfigi_candidate_statistics": {
+    "raw_candidate_rows": 20240,
+    "unique_cusip_ticker_pairs": 20240,
+    "original_mapping_groups": {
+      "SINGLE_TICKER_CANDIDATE": 19577,
+      "AMBIGUOUS": 331
+    }
+  },
+  "unmatched_statistics": {
+    "rows": 121658,
+    "unique_cusips": 121658,
+    "holding_rows": 32917266
+  },
+  "unmatched_reason_statistics": [
+    {
+      "reason": "No identifier found.",
+      "unique_cusips": 75016,
+      "holding_rows": 31458033
+    },
+    {
+      "reason": "Invalid idValue format.",
+      "unique_cusips": 46642,
+      "holding_rows": 1459233
+    }
+  ],
+  "raw_openfigi_response_validation": {
+    "valid_json_records": 141566,
+    "invalid_json_records": 0,
+    "expected_records": 141566,
+    "raw_file_preserved": true,
+    "api_calls_made": 0
+  },
+  "limitations": [
+    "SEC company ticker mappings are current snapshots.",
+    "OpenFIGI mappings do not establish historical ticker identity.",
+    "Price history availability does not prove that prices belong to the same historical security.",
+    "CUSIP validation checks format rather than checksum.",
+    "Ambiguous CUSIPs are not automatically resolved merely because one ticker has price history.",
+    "Unmatched securities remain preserved.",
+    "Ticker share-class punctuation is not automatically converted.",
+    "Holding-weighted coverage uses the validated historical CUSIP frequency inventory.",
+    "Coverage includes all position types and amendments; Gold eligibility coverage may differ.",
+    "Event-date price availability will be evaluated during Gold processing.",
+    "Raw OpenFIGI response validation checks JSON syntax and record count, not response semantics.",
+    "Sector classifications are not yet verified.",
+    "No external API requests were made."
+  ],
+  "silver_reference_storage": {
+    "parquet_files": 12,
+    "bytes": 7941085,
+    "mib": 7.5732
+  },
+  "execution_minutes": 1.67
+}

@@ -1,0 +1,15 @@
+{
+  "run_id": "20261206T075142543332Z",
+  "job_name": "TradeSignal-Gold-StockReturns",
+  "spark_version": "3.5.4-amzn-0",
+  "status": "FAILED",
+  "source_validation": {},
+  "market_returns": {},
+  "stock_returns": {},
+  "return_coverage": {},
+  "validation": {},
+  "warnings": [],
+  "datasets": {},
+  "error": "Silver stock prices: missing columns ['close']. Available columns: ['ticker_raw', 'ticker', 'trade_date', 'open_price', 'high_price', 'low_price', 'close_price', 'volume', 'open_interest', 'period', 'trade_time', 'exchange', 'security_category', 'source_file', 'year']",
+  "execution_minutes": 0.32
+}

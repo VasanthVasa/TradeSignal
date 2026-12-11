@@ -1,0 +1,370 @@
+{
+  "run_id": "20261206T070034307706Z",
+  "job_name": "TradeSignal-Silver-InstitutionalHoldings",
+  "spark_version": "3.5.4-amzn-0",
+  "status": "PASSED_WITH_WARNINGS",
+  "tables": {
+    "SUBMISSION": {
+      "source_files": 54,
+      "source_bytes": 25845045,
+      "source_rows": 409685,
+      "quarantined_rows": 0,
+      "silver_output_rows": 409685,
+      "conversion_failures": {
+        "FILING_DATE_conversion_failures": 0,
+        "PERIODOFREPORT_conversion_failures": 0
+      },
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 448,
+        "bytes": 11972798,
+        "gib": 0.0112
+      },
+      "execution_minutes": 0.78
+    },
+    "COVERPAGE": {
+      "source_files": 54,
+      "source_bytes": 73608385,
+      "source_rows": 409685,
+      "quarantined_rows": 0,
+      "silver_output_rows": 409685,
+      "conversion_failures": {
+        "REPORTCALENDARORQUARTER_conversion_failures": 0,
+        "DATEDENIEDEXPIRED_conversion_failures": 0,
+        "DATEREPORTED_conversion_failures": 0,
+        "AMENDMENTNO_conversion_failures": 0
+      },
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 448,
+        "bytes": 37338976,
+        "gib": 0.0348
+      },
+      "execution_minutes": 0.28
+    },
+    "SUMMARYPAGE": {
+      "source_files": 54,
+      "source_bytes": 11854514,
+      "source_rows": 326126,
+      "quarantined_rows": 0,
+      "silver_output_rows": 326126,
+      "conversion_failures": {
+        "OTHERINCLUDEDMANAGERSCOUNT_conversion_failures": 0,
+        "TABLEENTRYTOTAL_conversion_failures": 0,
+        "TABLEVALUETOTAL_conversion_failures": 0
+      },
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 448,
+        "bytes": 13108214,
+        "gib": 0.0122
+      },
+      "execution_minutes": 0.21
+    },
+    "OTHERMANAGER": {
+      "source_files": 54,
+      "source_bytes": 15764123,
+      "source_rows": 207051,
+      "quarantined_rows": 0,
+      "silver_output_rows": 207051,
+      "conversion_failures": {},
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 448,
+        "bytes": 10327933,
+        "gib": 0.0096
+      },
+      "execution_minutes": 0.2
+    },
+    "OTHERMANAGER2": {
+      "source_files": 54,
+      "source_bytes": 11486477,
+      "source_rows": 163101,
+      "quarantined_rows": 0,
+      "silver_output_rows": 163101,
+      "conversion_failures": {},
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 448,
+        "bytes": 7834613,
+        "gib": 0.0073
+      },
+      "execution_minutes": 0.18
+    },
+    "SIGNATURE": {
+      "source_files": 54,
+      "source_bytes": 46921329,
+      "source_rows": 409685,
+      "quarantined_rows": 0,
+      "silver_output_rows": 409685,
+      "conversion_failures": {
+        "SIGNATUREDATE_conversion_failures": 0
+      },
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 448,
+        "bytes": 28026737,
+        "gib": 0.0261
+      },
+      "execution_minutes": 0.21
+    },
+    "INFOTABLE": {
+      "source_files": 54,
+      "source_bytes": 12414331893,
+      "source_rows": 124012468,
+      "quarantined_rows": 0,
+      "silver_output_rows": 124012468,
+      "conversion_failures": {
+        "VALUE_conversion_failures": 0,
+        "SSHPRNAMT_conversion_failures": 0,
+        "VOTING_AUTH_SOLE_conversion_failures": 0,
+        "VOTING_AUTH_SHARED_conversion_failures": 0,
+        "VOTING_AUTH_NONE_conversion_failures": 0
+      },
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 1792,
+        "bytes": 6612302224,
+        "gib": 6.1582
+      },
+      "execution_minutes": 10.72
+    }
+  },
+  "warnings": [
+    "missing_summary_metadata: 665",
+    "report_period_conflicts: 317",
+    "invalid_format_cusip_rows: 185306",
+    "Value units and amendment reconciliation require Gold-layer validation"
+  ],
+  "source_inventory": {
+    "archives": 54,
+    "tsv_files": 378,
+    "bytes": 12599811766,
+    "gib": 11.7345,
+    "status": "PASSED"
+  },
+  "enriched_holdings": {
+    "expected_holdings": 124012468,
+    "output_holdings": 124012468,
+    "join_reconciliation": "PASSED",
+    "statistics": {
+      "output_holdings": 124012468,
+      "unique_holding_filings": 322917,
+      "unique_manager_ciks": 13267,
+      "unique_cusips": 153938,
+      "unique_valid_format_cusips": 141566,
+      "valid_format_cusip_rows": 123827162,
+      "invalid_format_cusip_rows": 185306,
+      "missing_submission_metadata": 0,
+      "missing_cover_metadata": 0,
+      "missing_summary_metadata": 665,
+      "negative_filing_delay": 0,
+      "amended_holding_rows": 9198335,
+      "analytics_candidates": 116156944,
+      "report_period_conflicts": 317,
+      "earliest_filing_date": "2013-05-20",
+      "latest_filing_date": "2026-08-31",
+      "earliest_report_date": "1987-03-31",
+      "latest_report_date": "2026-06-30"
+    },
+    "storage": {
+      "parquet_files": 2276,
+      "bytes": 8449114435,
+      "gib": 7.8689
+    }
+  },
+  "local_holding_count_comparison": {
+    "expected": 124012468,
+    "actual": 124012468,
+    "difference": 0
+  },
+  "overall_reconciliation": {
+    "source_rows": 125937801,
+    "silver_rows": 125937801,
+    "quarantined_rows": 0,
+    "status": "PASSED"
+  },
+  "submission_conflicting_keys": 0,
+  "coverpage_conflicting_keys": 0,
+  "summarypage_conflicting_keys": 0,
+  "position_statistics": [
+    {
+      "position_type": "CALL_OPTION",
+      "count": 3393151
+    },
+    {
+      "position_type": "PRINCIPAL",
+      "count": 981283
+    },
+    {
+      "position_type": "PUT_OPTION",
+      "count": 3340887
+    },
+    {
+      "position_type": "SHARES",
+      "count": 116297147
+    }
+  ],
+  "yearly_statistics": [
+    {
+      "report_year": 1987,
+      "holdings": 132,
+      "analytics_candidates": 0
+    },
+    {
+      "report_year": 2001,
+      "holdings": 180,
+      "analytics_candidates": 0
+    },
+    {
+      "report_year": 2002,
+      "holdings": 456,
+      "analytics_candidates": 0
+    },
+    {
+      "report_year": 2003,
+      "holdings": 474,
+      "analytics_candidates": 0
+    },
+    {
+      "report_year": 2004,
+      "holdings": 589,
+      "analytics_candidates": 0
+    },
+    {
+      "report_year": 2005,
+      "holdings": 607,
+      "analytics_candidates": 0
+    },
+    {
+      "report_year": 2006,
+      "holdings": 1982,
+      "analytics_candidates": 1981
+    },
+    {
+      "report_year": 2007,
+      "holdings": 5579,
+      "analytics_candidates": 5579
+    },
+    {
+      "report_year": 2008,
+      "holdings": 5921,
+      "analytics_candidates": 5921
+    },
+    {
+      "report_year": 2009,
+      "holdings": 21794,
+      "analytics_candidates": 20419
+    },
+    {
+      "report_year": 2010,
+      "holdings": 27887,
+      "analytics_candidates": 26287
+    },
+    {
+      "report_year": 2011,
+      "holdings": 49072,
+      "analytics_candidates": 46587
+    },
+    {
+      "report_year": 2012,
+      "holdings": 164790,
+      "analytics_candidates": 148355
+    },
+    {
+      "report_year": 2013,
+      "holdings": 4755177,
+      "analytics_candidates": 4315716
+    },
+    {
+      "report_year": 2014,
+      "holdings": 6630133,
+      "analytics_candidates": 6030433
+    },
+    {
+      "report_year": 2015,
+      "holdings": 6869701,
+      "analytics_candidates": 6330599
+    },
+    {
+      "report_year": 2016,
+      "holdings": 7023988,
+      "analytics_candidates": 6562135
+    },
+    {
+      "report_year": 2017,
+      "holdings": 7336895,
+      "analytics_candidates": 6931715
+    },
+    {
+      "report_year": 2018,
+      "holdings": 8237597,
+      "analytics_candidates": 7751946
+    },
+    {
+      "report_year": 2019,
+      "holdings": 8593916,
+      "analytics_candidates": 7989774
+    },
+    {
+      "report_year": 2020,
+      "holdings": 8966507,
+      "analytics_candidates": 8164695
+    },
+    {
+      "report_year": 2021,
+      "holdings": 10369545,
+      "analytics_candidates": 9580275
+    },
+    {
+      "report_year": 2022,
+      "holdings": 10799284,
+      "analytics_candidates": 10214496
+    },
+    {
+      "report_year": 2023,
+      "holdings": 11414502,
+      "analytics_candidates": 10764374
+    },
+    {
+      "report_year": 2024,
+      "holdings": 12507429,
+      "analytics_candidates": 11895670
+    },
+    {
+      "report_year": 2025,
+      "holdings": 13296342,
+      "analytics_candidates": 12709518
+    },
+    {
+      "report_year": 2026,
+      "holdings": 6931989,
+      "analytics_candidates": 6660469
+    }
+  ],
+  "silver_storage": {
+    "bytes": 6720911495,
+    "gib": 6.2593,
+    "parquet_files": 4480,
+    "raw_to_curated_size_ratio": 1.8747,
+    "storage_reduction_percent": 46.6586,
+    "compression": "snappy",
+    "partition_column": "source_year"
+  },
+  "limitations": [
+    "CUSIP validation checks format, not checksum.",
+    "CUSIP-to-ticker mapping is deferred.",
+    "Historical ticker identity remains unverified.",
+    "Value normalization is preliminary and must be verified against applicable SEC filing rules.",
+    "Original and amended filings are preserved.",
+    "Restatement and new-holdings amendment reconciliation is deferred to Gold.",
+    "Other manager tables are preserved separately to avoid multiplying holding records.",
+    "Missing filings must not be interpreted as exits.",
+    "Share changes are not necessarily purchases or sales because corporate actions can intervene.",
+    "Acceptance timestamps are unavailable.",
+    "Summary-page entry and value reconciliation will be performed before Gold aggregation.",
+    "Source counts represent parsed TSV records.",
+    "Analytics candidates are preliminary."
+  ],
+  "execution_minutes": 21.87
+}

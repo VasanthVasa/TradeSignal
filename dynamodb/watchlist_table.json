@@ -1,0 +1,38 @@
+{
+    "Table": {
+        "AttributeDefinitions": [
+            {
+                "AttributeName": "ticker",
+                "AttributeType": "S"
+            }
+        ],
+        "TableName": "TradeSignal-Watchlist",
+        "KeySchema": [
+            {
+                "AttributeName": "ticker",
+                "KeyType": "HASH"
+            }
+        ],
+        "TableStatus": "ACTIVE",
+        "CreationDateTime": "2026-12-06T09:38:54.616000+00:00",
+        "ProvisionedThroughput": {
+            "NumberOfDecreasesToday": 0,
+            "ReadCapacityUnits": 0,
+            "WriteCapacityUnits": 0
+        },
+        "TableSizeBytes": 143,
+        "ItemCount": 8,
+        "TableArn": "arn:aws:dynamodb:us-east-2:061945165695:table/TradeSignal-Watchlist",
+        "TableId": "25bd7169-e22e-44a8-ab84-0c80da5fe03c",
+        "BillingModeSummary": {
+            "BillingMode": "PAY_PER_REQUEST",
+            "LastUpdateToPayPerRequestDateTime": "2026-12-06T09:38:54.616000+00:00"
+        },
+        "DeletionProtectionEnabled": false,
+        "WarmThroughput": {
+            "ReadUnitsPerSecond": 12000,
+            "WriteUnitsPerSecond": 4000,
+            "Status": "ACTIVE"
+        }
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "FunctionName": "TradeSignal-FilingDiscovery",
+    "Runtime": "python3.12",
+    "Handler": "lambda_function.handler",
+    "Timeout": 120,
+    "MemorySize": 256,
+    "Architectures": [
+        "x86_64"
+    ]
+}

@@ -1,0 +1,342 @@
+{
+  "run_id": "20261206T055503375286Z",
+  "status": "PASSED_WITH_WARNINGS",
+  "spark_version": "3.5.4-amzn-0",
+  "source_path": "s3://tradesignal-data-lake-2026/temp/stock_prices/",
+  "silver_path": "s3://tradesignal-data-lake-2026/silver/stock_prices/",
+  "benchmark_path": "s3://tradesignal-data-lake-2026/silver/market_benchmark/",
+  "quarantine_path": "s3://tradesignal-data-lake-2026/quarantine/stock_prices/20261206T055503375286Z/",
+  "source_files": 13413,
+  "empty_source_files": 6,
+  "empty_file_names": [
+    "temp/stock_prices/data/daily/us/nasdaq stocks/2/lpcvu.us.txt",
+    "temp/stock_prices/data/daily/us/nyse etfs/1/gsxf.us.txt",
+    "temp/stock_prices/data/daily/us/nyse etfs/1/mlrx.us.txt",
+    "temp/stock_prices/data/daily/us/nyse etfs/2/tipg.us.txt",
+    "temp/stock_prices/data/daily/us/nyse stocks/1/bip_a.us.txt",
+    "temp/stock_prices/data/daily/us/nyse stocks/1/bip_b.us.txt"
+  ],
+  "source_header_count": 13407,
+  "source_bytes": 2051522843,
+  "expected_source_records": 28380357,
+  "source_records": 28380357,
+  "valid_records_before_deduplication": 28380326,
+  "invalid_records": 31,
+  "exact_duplicates_removed": 16,
+  "conflicting_records_quarantined": 0,
+  "clean_records": 28380310,
+  "silver_output_records": 28380310,
+  "row_reconciliation": "PASSED",
+  "quality_breakdown": {
+    "VALID": 28380326,
+    "NON_POSITIVE_PRICE": 31
+  },
+  "dataset_statistics": {
+    "total_records": 28380310,
+    "unique_tickers": 13405,
+    "earliest_date": "1962-01-02",
+    "latest_date": "2026-12-03",
+    "total_years": 65,
+    "research_period_records": 26518511
+  },
+  "security_category_statistics": [
+    {
+      "security_category": "ETF",
+      "records": 7552016,
+      "unique_tickers": 3956
+    },
+    {
+      "security_category": "STOCK",
+      "records": 20828294,
+      "unique_tickers": 9449
+    }
+  ],
+  "yearly_statistics": [
+    {
+      "year": 1962,
+      "count": 503
+    },
+    {
+      "year": 1963,
+      "count": 502
+    },
+    {
+      "year": 1964,
+      "count": 506
+    },
+    {
+      "year": 1965,
+      "count": 504
+    },
+    {
+      "year": 1966,
+      "count": 504
+    },
+    {
+      "year": 1967,
+      "count": 502
+    },
+    {
+      "year": 1968,
+      "count": 452
+    },
+    {
+      "year": 1969,
+      "count": 500
+    },
+    {
+      "year": 1970,
+      "count": 6578
+    },
+    {
+      "year": 1971,
+      "count": 6578
+    },
+    {
+      "year": 1972,
+      "count": 7180
+    },
+    {
+      "year": 1973,
+      "count": 7292
+    },
+    {
+      "year": 1974,
+      "count": 7307
+    },
+    {
+      "year": 1975,
+      "count": 7330
+    },
+    {
+      "year": 1976,
+      "count": 7336
+    },
+    {
+      "year": 1977,
+      "count": 10080
+    },
+    {
+      "year": 1978,
+      "count": 10080
+    },
+    {
+      "year": 1979,
+      "count": 10118
+    },
+    {
+      "year": 1980,
+      "count": 12530
+    },
+    {
+      "year": 1981,
+      "count": 12845
+    },
+    {
+      "year": 1982,
+      "count": 19737
+    },
+    {
+      "year": 1983,
+      "count": 23357
+    },
+    {
+      "year": 1984,
+      "count": 26871
+    },
+    {
+      "year": 1985,
+      "count": 34739
+    },
+    {
+      "year": 1986,
+      "count": 38450
+    },
+    {
+      "year": 1987,
+      "count": 41345
+    },
+    {
+      "year": 1988,
+      "count": 46557
+    },
+    {
+      "year": 1989,
+      "count": 47781
+    },
+    {
+      "year": 1990,
+      "count": 53072
+    },
+    {
+      "year": 1991,
+      "count": 55503
+    },
+    {
+      "year": 1992,
+      "count": 58587
+    },
+    {
+      "year": 1993,
+      "count": 60975
+    },
+    {
+      "year": 1994,
+      "count": 63177
+    },
+    {
+      "year": 1995,
+      "count": 65164
+    },
+    {
+      "year": 1996,
+      "count": 68071
+    },
+    {
+      "year": 1997,
+      "count": 69555
+    },
+    {
+      "year": 1998,
+      "count": 71422
+    },
+    {
+      "year": 1999,
+      "count": 73084
+    },
+    {
+      "year": 2000,
+      "count": 74955
+    },
+    {
+      "year": 2001,
+      "count": 75401
+    },
+    {
+      "year": 2002,
+      "count": 77095
+    },
+    {
+      "year": 2003,
+      "count": 77352
+    },
+    {
+      "year": 2004,
+      "count": 77787
+    },
+    {
+      "year": 2005,
+      "count": 452535
+    },
+    {
+      "year": 2006,
+      "count": 551959
+    },
+    {
+      "year": 2007,
+      "count": 610687
+    },
+    {
+      "year": 2008,
+      "count": 651762
+    },
+    {
+      "year": 2009,
+      "count": 674401
+    },
+    {
+      "year": 2010,
+      "count": 719276
+    },
+    {
+      "year": 2011,
+      "count": 772813
+    },
+    {
+      "year": 2012,
+      "count": 813781
+    },
+    {
+      "year": 2013,
+      "count": 872971
+    },
+    {
+      "year": 2014,
+      "count": 938374
+    },
+    {
+      "year": 2015,
+      "count": 1001397
+    },
+    {
+      "year": 2016,
+      "count": 1052574
+    },
+    {
+      "year": 2017,
+      "count": 1123138
+    },
+    {
+      "year": 2018,
+      "count": 1216990
+    },
+    {
+      "year": 2019,
+      "count": 1331469
+    },
+    {
+      "year": 2020,
+      "count": 1456134
+    },
+    {
+      "year": 2021,
+      "count": 1650455
+    },
+    {
+      "year": 2022,
+      "count": 1834121
+    },
+    {
+      "year": 2023,
+      "count": 1972015
+    },
+    {
+      "year": 2024,
+      "count": 2193749
+    },
+    {
+      "year": 2025,
+      "count": 2433996
+    },
+    {
+      "year": 2026,
+      "count": 2646449
+    }
+  ],
+  "benchmark_statistics": {
+    "records": 5477,
+    "earliest_date": "2005-02-25",
+    "latest_date": "2026-12-03"
+  },
+  "benchmark_output_records": 5477,
+  "silver_storage": {
+    "parquet_files": 65,
+    "bytes": 1076082996,
+    "gib": 1.0022
+  },
+  "benchmark_storage": {
+    "parquet_files": 1,
+    "bytes": 187427,
+    "gib": 0.0002
+  },
+  "raw_to_curated_size_ratio": 1.91,
+  "partition_column": "year",
+  "compression_codec": "snappy",
+  "price_adjustment_method": "UNVERIFIED",
+  "warnings": [
+    "Known empty source files excluded",
+    "Invalid records quarantined",
+    "Exact duplicate records removed"
+  ],
+  "execution_minutes": 14.32
+}

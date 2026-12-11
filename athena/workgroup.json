@@ -1,0 +1,31 @@
+{
+    "WorkGroup": {
+        "Name": "tradesignal-analytics",
+        "State": "ENABLED",
+        "Configuration": {
+            "ResultConfiguration": {
+                "OutputLocation": "s3://tradesignal-data-lake-2026/athena-results/",
+                "EncryptionConfiguration": {
+                    "EncryptionOption": "SSE_S3"
+                }
+            },
+            "EnforceWorkGroupConfiguration": true,
+            "PublishCloudWatchMetricsEnabled": true,
+            "BytesScannedCutoffPerQuery": 5368709120,
+            "RequesterPaysEnabled": false,
+            "EngineVersion": {
+                "SelectedEngineVersion": "Athena engine version 3",
+                "EffectiveEngineVersion": "Athena engine version 3"
+            },
+            "EnableMinimumEncryptionConfiguration": false,
+            "SystemTableStatuses": [
+                {
+                    "TableName": "QUERY_EXECUTIONS",
+                    "Enabled": false
+                }
+            ]
+        },
+        "Description": "TradeSignal historical analytics and performance benchmarking",
+        "CreationTime": "2026-12-06T09:07:41.719000+00:00"
+    }
+}

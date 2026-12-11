@@ -1,0 +1,13 @@
+{
+    "Name": "TradeSignal-Gold-MasterAnalytics",
+    "Command": {
+        "Name": "glueetl",
+        "ScriptLocation": "s3://aws-glue-assets-061945165695-us-east-2/scripts/TradeSignal-Gold-MasterAnalytics.py",
+        "PythonVersion": "3"
+    },
+    "GlueVersion": "5.0",
+    "WorkerType": "G.1X",
+    "NumberOfWorkers": 10,
+    "Timeout": 120,
+    "MaxRetries": 0
+}

@@ -1,0 +1,13 @@
+.env
+.env.*
+*.pem
+*.key
+*.zip
+*.parquet
+*.tsv
+*.csv
+__pycache__/
+*.pyc
+.aws/
+credentials
+.streamlit/secrets.toml

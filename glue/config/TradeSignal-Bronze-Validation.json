@@ -1,0 +1,13 @@
+{
+    "Name": "TradeSignal-Bronze-Validation",
+    "Command": {
+        "Name": "pythonshell",
+        "ScriptLocation": "s3://aws-glue-assets-061945165695-us-east-2/scripts/TradeSignal-Bronze-Validation.py",
+        "PythonVersion": "3.9"
+    },
+    "GlueVersion": "3.0",
+    "WorkerType": null,
+    "NumberOfWorkers": null,
+    "Timeout": 30,
+    "MaxRetries": 0
+}

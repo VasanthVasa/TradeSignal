@@ -1,0 +1,43 @@
+{
+  "run_id": "20261206T081948916071Z",
+  "version": "master-v1.0",
+  "status": "FAILED",
+  "stages": {
+    "01_insider": {
+      "version": "master-v1.0",
+      "inputs": {
+        "silver/insider_transactions/": "afd8b6f96c05e67afbfba071b37960bb8c4a41f31db79a9b2524b1585338c604",
+        "silver/sec_insider_345/submission/": "fd61bf578764553b57d5fb005928533d6b204b8933638d4c9270b0cebad9d0b4",
+        "gold/stock_returns/": "4921ab92d5e1fe0a9a8bb4d1259347a32d075907e74160c4642e750445f4a0ac",
+        "gold/trading_calendar/": "fb0f39933be352bce642e32d66baca679922af64db86239011e97cfacb77727d"
+      },
+      "outputs": {
+        "gold/insider_analytics/": "66744dbb1d64f0dd5e4668f64f863904d893c918d89bc271a57b2fe442a36a46"
+      },
+      "metrics": {
+        "source_rows": 10111543,
+        "eligibility": {
+          "NOT_CANDIDATE": 6616641,
+          "AMENDMENT_EXCLUDED": 216896,
+          "ELIGIBLE": 3278000,
+          "DATE_EXCLUDED": 6
+        },
+        "output_rows": 3278000,
+        "eligible_duplicates_or_conflicts_removed": 0
+      },
+      "execution": "COMPLETED"
+    }
+  },
+  "limitations": [
+    "Historical security identity and price adjustment unverified",
+    "Original insider filings only; amended filings and original filings with identifiable amendments excluded conservatively",
+    "Institutional manager-quarter groups with amendments or multiple original reports excluded",
+    "Institutional exits require an eligible consecutive manager report; no missing filing treated as exit",
+    "13F share changes not adjusted for splits; value units not used for change classification",
+    "Filing date only: baseline is next observed SPY session close",
+    "Combined signals are same-session co-occurrences, not causal or predictive evidence",
+    "Sector analysis unavailable without validated sector reference"
+  ],
+  "error": "Column manager_cik#3180 are ambiguous. It's probably because you joined several Datasets together, and some of these Datasets are the same. This column points to one of the Datasets but Spark is unable to figure out which one. Please alias the Datasets with different names via `Dataset.as` before joining them, and specify the column using qualified name, e.g. `df.as(\"a\").join(df.as(\"b\"), $\"a.id\" > $\"b.id\")`. You can also set spark.sql.analyzer.failAmbiguousSelfJoin to false to disable this check.",
+  "execution_minutes": 2.85
+}

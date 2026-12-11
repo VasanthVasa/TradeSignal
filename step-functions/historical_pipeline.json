@@ -1,0 +1,258 @@
+{
+  "Comment": "TradeSignal historical Bronze-Silver-Gold pipeline",
+  "StartAt": "SelectExecutionMode",
+  "TimeoutSeconds": 21600,
+  "States": {
+    "SelectExecutionMode": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "And": [
+            {
+              "Variable": "$.extract_sec",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.extract_sec",
+              "BooleanEquals": true
+            }
+          ],
+          "Next": "ExtractSECArchives"
+        }
+      ],
+      "Default": "ValidateBronze"
+    },
+    "ExtractSECArchives": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::glue:startJobRun.sync",
+      "Parameters": {
+        "JobName": "TradeSignal-Bronze-ZIP-Extraction"
+      },
+      "ResultPath": null,
+      "Next": "ValidateBronze"
+    },
+    "ValidateBronze": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::glue:startJobRun.sync",
+      "Parameters": {
+        "JobName": "TradeSignal-Bronze-Validation"
+      },
+      "ResultPath": null,
+      "Next": "SilverTransformations"
+    },
+    "SilverTransformations": {
+      "Type": "Parallel",
+      "Branches": [
+        {
+          "StartAt": "StockPrices",
+          "States": {
+            "StockPrices": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::glue:startJobRun.sync",
+              "Parameters": {
+                "JobName": "TradeSignal-Silver-StockPrices"
+              },
+              "ResultPath": null,
+              "End": true
+            }
+          }
+        },
+        {
+          "StartAt": "InsiderTransactions",
+          "States": {
+            "InsiderTransactions": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::glue:startJobRun.sync",
+              "Parameters": {
+                "JobName": "TradeSignal-Silver-InsiderTransactions"
+              },
+              "ResultPath": null,
+              "End": true
+            }
+          }
+        },
+        {
+          "StartAt": "InstitutionalHoldings",
+          "States": {
+            "InstitutionalHoldings": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::glue:startJobRun.sync",
+              "Parameters": {
+                "JobName": "TradeSignal-Silver-InstitutionalHoldings"
+              },
+              "ResultPath": null,
+              "End": true
+            }
+          }
+        }
+      ],
+      "ResultPath": null,
+      "Next": "ReferenceData"
+    },
+    "ReferenceData": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::glue:startJobRun.sync",
+      "Parameters": {
+        "JobName": "TradeSignal-Silver-ReferenceData"
+      },
+      "ResultPath": null,
+      "Next": "StockReturns"
+    },
+    "StockReturns": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::glue:startJobRun.sync",
+      "Parameters": {
+        "JobName": "TradeSignal-Gold-StockReturns"
+      },
+      "ResultPath": null,
+      "Next": "MasterAnalytics"
+    },
+    "MasterAnalytics": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::glue:startJobRun.sync",
+      "Parameters": {
+        "JobName": "TradeSignal-Gold-MasterAnalytics"
+      },
+      "ResultPath": null,
+      "Next": "RefreshDataCatalog"
+    },
+    "RefreshDataCatalog": {
+      "Type": "Parallel",
+      "Branches": [
+        {
+          "StartAt": "Silver_StartCrawler",
+          "States": {
+            "Silver_StartCrawler": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::aws-sdk:glue:startCrawler",
+              "Parameters": {
+                "Name": "TradeSignal-Silver-Crawler"
+              },
+              "ResultPath": null,
+              "Next": "Silver_WaitForCrawler"
+            },
+            "Silver_WaitForCrawler": {
+              "Type": "Wait",
+              "Seconds": 30,
+              "Next": "Silver_GetCrawlerStatus"
+            },
+            "Silver_GetCrawlerStatus": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::aws-sdk:glue:getCrawler",
+              "Parameters": {
+                "Name": "TradeSignal-Silver-Crawler"
+              },
+              "ResultPath": "$.crawler",
+              "Next": "Silver_CheckCrawlerStatus"
+            },
+            "Silver_CheckCrawlerStatus": {
+              "Type": "Choice",
+              "Choices": [
+                {
+                  "And": [
+                    {
+                      "Variable": "$.crawler.Crawler.State",
+                      "StringEquals": "READY"
+                    },
+                    {
+                      "Variable": "$.crawler.Crawler.LastCrawl.Status",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.crawler.Crawler.LastCrawl.Status",
+                      "StringEquals": "SUCCEEDED"
+                    }
+                  ],
+                  "Next": "Silver_CrawlerSucceeded"
+                },
+                {
+                  "Variable": "$.crawler.Crawler.State",
+                  "StringEquals": "READY",
+                  "Next": "Silver_CrawlerFailed"
+                }
+              ],
+              "Default": "Silver_WaitForCrawler"
+            },
+            "Silver_CrawlerSucceeded": {
+              "Type": "Succeed"
+            },
+            "Silver_CrawlerFailed": {
+              "Type": "Fail",
+              "Error": "CrawlerFailed",
+              "Cause": "TradeSignal-Silver-Crawler"
+            }
+          }
+        },
+        {
+          "StartAt": "Gold_StartCrawler",
+          "States": {
+            "Gold_StartCrawler": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::aws-sdk:glue:startCrawler",
+              "Parameters": {
+                "Name": "TradeSignal-Gold-Crawler"
+              },
+              "ResultPath": null,
+              "Next": "Gold_WaitForCrawler"
+            },
+            "Gold_WaitForCrawler": {
+              "Type": "Wait",
+              "Seconds": 30,
+              "Next": "Gold_GetCrawlerStatus"
+            },
+            "Gold_GetCrawlerStatus": {
+              "Type": "Task",
+              "Resource": "arn:aws:states:::aws-sdk:glue:getCrawler",
+              "Parameters": {
+                "Name": "TradeSignal-Gold-Crawler"
+              },
+              "ResultPath": "$.crawler",
+              "Next": "Gold_CheckCrawlerStatus"
+            },
+            "Gold_CheckCrawlerStatus": {
+              "Type": "Choice",
+              "Choices": [
+                {
+                  "And": [
+                    {
+                      "Variable": "$.crawler.Crawler.State",
+                      "StringEquals": "READY"
+                    },
+                    {
+                      "Variable": "$.crawler.Crawler.LastCrawl.Status",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.crawler.Crawler.LastCrawl.Status",
+                      "StringEquals": "SUCCEEDED"
+                    }
+                  ],
+                  "Next": "Gold_CrawlerSucceeded"
+                },
+                {
+                  "Variable": "$.crawler.Crawler.State",
+                  "StringEquals": "READY",
+                  "Next": "Gold_CrawlerFailed"
+                }
+              ],
+              "Default": "Gold_WaitForCrawler"
+            },
+            "Gold_CrawlerSucceeded": {
+              "Type": "Succeed"
+            },
+            "Gold_CrawlerFailed": {
+              "Type": "Fail",
+              "Error": "CrawlerFailed",
+              "Cause": "TradeSignal-Gold-Crawler"
+            }
+          }
+        }
+      ],
+      "ResultPath": null,
+      "Next": "PipelineCompleted"
+    },
+    "PipelineCompleted": {
+      "Type": "Succeed"
+    }
+  }
+}

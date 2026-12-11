@@ -1,0 +1,9 @@
+{
+    "Name": "TradeSignal-SEC-15Min",
+    "Arn": "arn:aws:events:us-east-2:061945165695:rule/TradeSignal-SEC-15Min",
+    "ScheduleExpression": "rate(15 minutes)",
+    "State": "DISABLED",
+    "Description": "TradeSignal incremental SEC filing discovery",
+    "EventBusName": "default",
+    "CreatedBy": "061945165695"
+}

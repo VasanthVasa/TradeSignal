@@ -1,0 +1,92 @@
+{
+    "Crawler": {
+        "Name": "TradeSignal-Gold-Crawler",
+        "Role": "AWSGlueServiceRole-TradeSignal",
+        "Targets": {
+            "S3Targets": [
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/gold/stock_returns/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/gold/market_returns/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/gold/trading_calendar/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/gold/stock_return_coverage/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/gold/insider_analytics/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/gold/institutional_quarterly_positions/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/gold/institutional_holdings_changes/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/gold/institutional_return_analytics/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/gold/insider_clusters/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/gold/combined_signals/",
+                    "Exclusions": []
+                },
+                {
+                    "Path": "s3://tradesignal-data-lake-2026/gold/dashboard_aggregations/",
+                    "Exclusions": []
+                }
+            ],
+            "JdbcTargets": [],
+            "MongoDBTargets": [],
+            "DynamoDBTargets": [],
+            "CatalogTargets": [],
+            "DeltaTargets": [],
+            "IcebergTargets": [],
+            "HudiTargets": [],
+            "LineageTargets": []
+        },
+        "DatabaseName": "tradesignal_gold",
+        "Description": "TradeSignal historical Parquet catalog",
+        "Classifiers": [],
+        "RecrawlPolicy": {
+            "RecrawlBehavior": "CRAWL_EVERYTHING"
+        },
+        "SchemaChangePolicy": {
+            "UpdateBehavior": "UPDATE_IN_DATABASE",
+            "DeleteBehavior": "LOG"
+        },
+        "LineageConfiguration": {
+            "CrawlerLineageSettings": "DISABLE"
+        },
+        "State": "READY",
+        "CrawlElapsedTime": 0,
+        "CreationTime": "2026-12-06T09:00:06+00:00",
+        "LastUpdated": "2026-12-06T09:00:06+00:00",
+        "LastCrawl": {
+            "Status": "SUCCEEDED",
+            "LogGroup": "/aws-glue/crawlers",
+            "LogStream": "TradeSignal-Gold-Crawler",
+            "MessagePrefix": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+            "StartTime": "2026-12-06T09:01:04+00:00"
+        },
+        "Version": 1,
+        "Configuration": "{\"Version\":1.0,\"CrawlerOutput\":{\"Partitions\":{\"AddOrUpdateBehavior\":\"InheritFromTable\"}}}",
+        "LakeFormationConfiguration": {
+            "UseLakeFormationCredentials": false,
+            "AccountId": ""
+        }
+    }
+}

@@ -1,0 +1,4153 @@
+{
+    "TableList": [
+        {
+            "Name": "coverpage",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:59+00:00",
+            "UpdateTime": "2026-12-06T09:01:59+00:00",
+            "LastAccessTime": "2026-12-06T09:01:59+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "reportcalendarorquarter",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "isamendment",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "amendmentno",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "amendmenttype",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "confdeniedexpired",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "datedeniedexpired",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "datereported",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "reasonfornonconfidentiality",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "filingmanager_name",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "filingmanager_street1",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "filingmanager_street2",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "filingmanager_city",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "filingmanager_stateorcountry",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "filingmanager_zipcode",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "reporttype",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "form13ffilenumber",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "crdnumber",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "secfilenumber",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "provideinfoforinstruction5",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "additionalinformation",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_archive",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "reportcalendarorquarter_parsed",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "datedeniedexpired_parsed",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "datereported_parsed",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "amendmentno_numeric",
+                        "Type": "decimal(38,6)"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_13f/coverpage/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "37338976",
+                    "objectCount": "448",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "409685",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "137",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "37338976",
+                "objectCount": "448",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "409685",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "137",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "cusip_frequency_inventory",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:05+00:00",
+            "UpdateTime": "2026-12-06T09:02:05+00:00",
+            "LastAccessTime": "2026-12-06T09:02:05+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "holding_row_count",
+                        "Type": "bigint"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_frequency_inventory/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "1101806",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "141566",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "14",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "1101806",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "141566",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "14",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "cusip_mapping_coverage",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:06+00:00",
+            "UpdateTime": "2026-12-06T09:02:06+00:00",
+            "LastAccessTime": "2026-12-06T09:02:06+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "mapping_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "unique_cusips",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "holding_rows",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "unique_cusip_percentage",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "valid_holding_percentage",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "all_holding_percentage",
+                        "Type": "double"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_mapping_coverage/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "2274",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "5",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "103",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "2274",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "5",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "103",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "cusip_master_mapping",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:06+00:00",
+            "UpdateTime": "2026-12-06T09:02:06+00:00",
+            "LastAccessTime": "2026-12-06T09:02:06+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "provisional_ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "holding_row_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "ticker_candidate_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "ticker_candidates",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "price_ticker_candidate_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "price_ticker_candidates",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "original_mapping_group",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "reason",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "mapping_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "historical_identity_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "historical_mapping_verified",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "first_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "last_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "price_record_count",
+                        "Type": "bigint"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_master_mapping/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "1577302",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "141566",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "19",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "1577302",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "141566",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "19",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "cusip_provisional_price_mapping",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:06+00:00",
+            "UpdateTime": "2026-12-06T09:02:06+00:00",
+            "LastAccessTime": "2026-12-06T09:02:06+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "provisional_ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "holding_row_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "ticker_candidate_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "ticker_candidates",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "price_ticker_candidate_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "price_ticker_candidates",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "original_mapping_group",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "reason",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "mapping_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "historical_identity_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "historical_mapping_verified",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "first_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "last_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "price_record_count",
+                        "Type": "bigint"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_provisional_price_mapping/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "305531",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "9437",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "50",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "305531",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "9437",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "50",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "cusip_ticker_candidates",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:06+00:00",
+            "UpdateTime": "2026-12-06T09:02:06+00:00",
+            "LastAccessTime": "2026-12-06T09:02:06+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "first_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "last_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "price_record_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "price_history_available",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "historical_identity_status",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_ticker_candidates/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "345152",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "20240",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "25",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "345152",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "20240",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "25",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "cusip_unmatched",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:05+00:00",
+            "UpdateTime": "2026-12-06T09:02:05+00:00",
+            "LastAccessTime": "2026-12-06T09:02:05+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "holding_row_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "reason",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_unmatched/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "951201",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "121658",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "14",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "951201",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "121658",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "14",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "cusip_unresolved_mapping",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:07+00:00",
+            "UpdateTime": "2026-12-06T09:02:07+00:00",
+            "LastAccessTime": "2026-12-06T09:02:06+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "provisional_ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "holding_row_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "ticker_candidate_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "ticker_candidates",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "price_ticker_candidate_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "price_ticker_candidates",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "original_mapping_group",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "reason",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "mapping_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "historical_identity_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "historical_mapping_verified",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "first_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "last_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "price_record_count",
+                        "Type": "bigint"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/cusip_unresolved_mapping/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "1182006",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "132129",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "16",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "1182006",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "132129",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "16",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "deriv_holding",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:55+00:00",
+            "UpdateTime": "2026-12-06T09:01:56+00:00",
+            "LastAccessTime": "2026-12-06T09:01:56+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "deriv_holding_sk",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_title",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_title_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "conv_exercise_price",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "conv_exercise_price_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_form_type",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_form_type_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "exercise_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "exercise_date_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "expiration_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "expiration_date_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_title",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_title_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_shares",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "undlyng_sec_shares_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_value",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "undlyng_sec_value_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "direct_indirect_ownership",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "direct_indirect_ownership_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nature_of_ownership",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nature_of_ownership_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_quarter",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "conv_exercise_price_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "exercise_date_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "expiration_date_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_shares_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_value_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans_raw",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/deriv_holding/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "59790301",
+                    "objectCount": "21",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "1761313",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "65",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "59790301",
+                "objectCount": "21",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "1761313",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "65",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "deriv_trans",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:54+00:00",
+            "UpdateTime": "2026-12-06T09:01:55+00:00",
+            "LastAccessTime": "2026-12-06T09:01:55+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "deriv_trans_sk",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_title",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_title_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "conv_exercise_price",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "conv_exercise_price_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "trans_date_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "deemed_execution_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "deemed_execution_date_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_form_type",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_code",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "equity_swap_involved",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "equity_swap_trans_cd_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_timeliness",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_timeliness_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_shares",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "trans_shares_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_total_value",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "trans_total_value_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_pricepershare",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "trans_pricepershare_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_acquired_disp_cd",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_acquired_disp_cd_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "excercise_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "excercise_date_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "expiration_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "expiration_date_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_title",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_title_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_shares",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "undlyng_sec_shares_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_value",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "undlyng_sec_value_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "direct_indirect_ownership",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "direct_indirect_ownership_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nature_of_ownership",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nature_of_ownership_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_quarter",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "conv_exercise_price_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_date_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "deemed_execution_date_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "equity_swap_involved_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_shares_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_total_value_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_pricepershare_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "excercise_date_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "expiration_date_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_shares_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "undlyng_sec_value_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans_raw",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/deriv_trans/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "147960617",
+                    "objectCount": "21",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "2757824",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "113",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "147960617",
+                "objectCount": "21",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "2757824",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "113",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "footnotes",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:56+00:00",
+            "UpdateTime": "2026-12-06T09:01:57+00:00",
+            "LastAccessTime": "2026-12-06T09:01:57+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "footnote_id",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "footnote_txt",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_quarter",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/footnotes/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "564205626",
+                    "objectCount": "21",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "9493188",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "245",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "564205626",
+                "objectCount": "21",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "9493188",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "245",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "infotable",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:03+00:00",
+            "UpdateTime": "2026-12-06T09:02:03+00:00",
+            "LastAccessTime": "2026-12-06T09:02:03+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "infotable_sk",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nameofissuer",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "titleofclass",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "figi",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "value",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "sshprnamt",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "sshprnamttype",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "putcall",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "investmentdiscretion",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "othermanager",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "voting_auth_sole",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "voting_auth_shared",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "voting_auth_none",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_archive",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "value_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "sshprnamt_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "voting_auth_sole_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "voting_auth_shared_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "voting_auth_none_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "cusip_normalized",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cusip_format_valid",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "position_type",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_13f/infotable/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "6612302224",
+                    "objectCount": "1792",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "124012468",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "119",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "6612302224",
+                "objectCount": "1792",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "124012468",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "119",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "insider_transactions",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:48+00:00",
+            "UpdateTime": "2026-12-06T09:01:48+00:00",
+            "LastAccessTime": "2026-12-06T09:01:48+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "transaction_id",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "transaction_category",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_title",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "deemed_execution_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "trans_form_type",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_code",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_shares",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "trans_pricepershare",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "trans_acquired_disp_cd",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "direct_indirect_ownership",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nature_of_ownership",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "equity_swap_involved",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_quarter",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "filing_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "period_of_report",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "date_of_orig_sub",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "document_type",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "issuercik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "issuername",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "issuertradingsymbol",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "issuer_ticker_normalized",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "aff10b5one",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "is_amendment",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "filing_metadata_found",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "reporting_owner_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "reporting_owner_ciks",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "reporting_owner_names",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "reporting_owner_relationships",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "reporting_owner_titles",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "has_director",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "has_officer",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "has_ten_percent_owner",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "filing_metadata_conflict",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "filing_year",
+                        "Type": "int"
+                    },
+                    {
+                        "Name": "filing_delay_days",
+                        "Type": "int"
+                    },
+                    {
+                        "Name": "transaction_value",
+                        "Type": "decimal(38,10)"
+                    },
+                    {
+                        "Name": "transaction_direction",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "is_purchase_sale_candidate",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "is_analytics_candidate",
+                        "Type": "boolean"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/insider_transactions/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "546785210",
+                    "objectCount": "21",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "10111543",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "109",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "546785210",
+                "objectCount": "21",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "10111543",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "109",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "institutional_holdings",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:49+00:00",
+            "UpdateTime": "2026-12-06T09:01:49+00:00",
+            "LastAccessTime": "2026-12-06T09:01:49+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "infotable_sk",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nameofissuer",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "titleofclass",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "figi",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "value",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "sshprnamt",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "sshprnamttype",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "putcall",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "investmentdiscretion",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "othermanager",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "voting_auth_sole",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "voting_auth_shared",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "voting_auth_none",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_archive",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "value_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "sshprnamt_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "voting_auth_sole_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "voting_auth_shared_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "voting_auth_none_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "cusip_normalized",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cusip_format_valid",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "position_type",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_year",
+                        "Type": "int"
+                    },
+                    {
+                        "Name": "filing_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "report_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "submissiontype",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "manager_cik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "submission_metadata_present",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "filingmanager_name",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "reportcalendarorquarter_parsed",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "isamendment",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "amendmentno_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "amendmenttype",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "reporttype",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "form13ffilenumber",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "confdeniedexpired",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cover_metadata_present",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "tableentrytotal_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "tablevaluetotal_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "isconfidentialomitted",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "summary_metadata_present",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "report_quarter",
+                        "Type": "int"
+                    },
+                    {
+                        "Name": "filing_delay_days",
+                        "Type": "int"
+                    },
+                    {
+                        "Name": "reported_value_raw",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "expected_value_multiplier",
+                        "Type": "int"
+                    },
+                    {
+                        "Name": "value_usd_candidate",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "value_unit_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "is_amended_filing",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "analytics_candidate",
+                        "Type": "boolean"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/institutional_holdings/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "8449114435",
+                    "objectCount": "2276",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "124012468",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "186",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "report_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "8449114435",
+                "objectCount": "2276",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "124012468",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "186",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "market_benchmark",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:47+00:00",
+            "UpdateTime": "2026-12-06T09:01:47+00:00",
+            "LastAccessTime": "2026-12-06T09:01:47+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "ticker_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trade_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "open_price",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "high_price",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "low_price",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "close_price",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "volume",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "open_interest",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "period",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trade_time",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "exchange",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_category",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "year",
+                        "Type": "int"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/market_benchmark/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "187427",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "5477",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "44",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "187427",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "5477",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "44",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "nonderiv_holding",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:53+00:00",
+            "UpdateTime": "2026-12-06T09:01:54+00:00",
+            "LastAccessTime": "2026-12-06T09:01:54+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nonderiv_holding_sk",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_title",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_title_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_form_type",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_form_type_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "direct_indirect_ownership",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "direct_indirect_ownership_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nature_of_ownership",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nature_of_ownership_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_quarter",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans_raw",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/nonderiv_holding/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "59292395",
+                    "objectCount": "21",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "2407604",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "49",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "59292395",
+                "objectCount": "21",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "2407604",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "49",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "nonderiv_trans",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:52+00:00",
+            "UpdateTime": "2026-12-06T09:01:53+00:00",
+            "LastAccessTime": "2026-12-06T09:01:53+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nonderiv_trans_sk",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_title",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_title_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "trans_date_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "deemed_execution_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "deemed_execution_date_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_form_type",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_code",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "equity_swap_involved",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "equity_swap_trans_cd_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_timeliness",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_timeliness_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_shares",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "trans_shares_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_pricepershare",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "trans_pricepershare_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_acquired_disp_cd",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_acquired_disp_cd_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans",
+                        "Type": "decimal(28,10)"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "direct_indirect_ownership",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "direct_indirect_ownership_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nature_of_ownership",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "nature_of_ownership_fn",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_quarter",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_date_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "deemed_execution_date_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "equity_swap_involved_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_shares_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trans_pricepershare_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "shrs_ownd_folwng_trans_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "valu_ownd_folwng_trans_raw",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/nonderiv_trans/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "302894645",
+                    "objectCount": "21",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "7353719",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "88",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "302894645",
+                "objectCount": "21",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "7353719",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "88",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "openfigi_raw_candidates",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:05+00:00",
+            "UpdateTime": "2026-12-06T09:02:05+00:00",
+            "LastAccessTime": "2026-12-06T09:02:05+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "name",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "figi",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "compositefigi",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "shareclassfigi",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "exchcode",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "marketsector",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "securitytype",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "securitytype2",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "securitydescription",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "holding_row_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "mapping_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "original_mapping_group",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/openfigi_raw_candidates/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "1183375",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "20240",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "109",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "1183375",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "20240",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "109",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "othermanager",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:01+00:00",
+            "UpdateTime": "2026-12-06T09:02:01+00:00",
+            "LastAccessTime": "2026-12-06T09:02:01+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "othermanager_sk",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "form13ffilenumber",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "crdnumber",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "secfilenumber",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "name",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_archive",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cik_normalized",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_13f/othermanager/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "10327933",
+                    "objectCount": "448",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "207051",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "69",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "10327933",
+                "objectCount": "448",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "207051",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "69",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "othermanager2",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:02+00:00",
+            "UpdateTime": "2026-12-06T09:02:02+00:00",
+            "LastAccessTime": "2026-12-06T09:02:02+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "sequencenumber",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "form13ffilenumber",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "crdnumber",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "secfilenumber",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "name",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_archive",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cik_normalized",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_13f/othermanager2/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "7834613",
+                    "objectCount": "448",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "163101",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "63",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "7834613",
+                "objectCount": "448",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "163101",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "63",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "owner_signature",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:57+00:00",
+            "UpdateTime": "2026-12-06T09:01:58+00:00",
+            "LastAccessTime": "2026-12-06T09:01:58+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "ownersignaturename",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "ownersignaturedate",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_quarter",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "ownersignaturedate_raw",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/owner_signature/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "109659950",
+                    "objectCount": "21",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "4793015",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "64",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "109659950",
+                "objectCount": "21",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "4793015",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "64",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "reportingowner",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:51+00:00",
+            "UpdateTime": "2026-12-06T09:01:51+00:00",
+            "LastAccessTime": "2026-12-06T09:01:51+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "rptownercik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "rptownername",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "rptowner_relationship",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "rptowner_title",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "rptowner_txt",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "rptowner_street1",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "rptowner_street2",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "rptowner_city",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "rptowner_state",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "rptowner_zipcode",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "rptowner_state_desc",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "file_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_quarter",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/reportingowner/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "159222752",
+                    "objectCount": "21",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "4874337",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "56",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "159222752",
+                "objectCount": "21",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "4874337",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "56",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "sec_cik_ticker_mapping",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:05+00:00",
+            "UpdateTime": "2026-12-06T09:02:05+00:00",
+            "LastAccessTime": "2026-12-06T09:02:05+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "company_names",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "exchanges",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "reference_sources",
+                        "Type": "array<string>"
+                    },
+                    {
+                        "Name": "tickers_per_cik",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "ciks_per_ticker",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "first_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "last_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "price_record_count",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "price_history_available",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "mapping_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "historical_identity_status",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/sec_cik_ticker_mapping/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "341505",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "10348",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "50",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "341505",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "10348",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "50",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "sec_company_tickers_exchange_raw",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:04+00:00",
+            "UpdateTime": "2026-12-06T09:02:04+00:00",
+            "LastAccessTime": "2026-12-06T09:02:04+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "cik_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "ticker_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "company_name",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "exchange",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "reference_source",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/sec_company_tickers_exchange_raw/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "401953",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "10348",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "60",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "401953",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "10348",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "60",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "sec_company_tickers_raw",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:04+00:00",
+            "UpdateTime": "2026-12-06T09:02:04+00:00",
+            "LastAccessTime": "2026-12-06T09:02:04+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "cik_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "ticker_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "company_name",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "reference_source",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/sec_company_tickers_raw/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "399000",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "10348",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "60",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "399000",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "10348",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "60",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "signature",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:02+00:00",
+            "UpdateTime": "2026-12-06T09:02:03+00:00",
+            "LastAccessTime": "2026-12-06T09:02:03+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "name",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "title",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "phone",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "signature",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "city",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stateorcountry",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "signaturedate",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_archive",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "signaturedate_parsed",
+                        "Type": "date"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_13f/signature/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "28026737",
+                    "objectCount": "448",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "409685",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "99",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "28026737",
+                "objectCount": "448",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "409685",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "99",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "stock_prices",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:46+00:00",
+            "UpdateTime": "2026-12-06T09:01:46+00:00",
+            "LastAccessTime": "2026-12-06T09:01:46+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "ticker_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trade_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "open_price",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "high_price",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "low_price",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "close_price",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "volume",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "open_interest",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "period",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trade_time",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "exchange",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_category",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/stock_prices/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "1076082996",
+                    "objectCount": "65",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "28380310",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "52",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "1076082996",
+                "objectCount": "65",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "28380310",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "52",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "stock_security_inventory",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:04+00:00",
+            "UpdateTime": "2026-12-06T09:02:04+00:00",
+            "LastAccessTime": "2026-12-06T09:02:04+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "first_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "last_price_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "price_record_count",
+                        "Type": "bigint"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/reference_data/stock_security_inventory/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "149980",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "13405",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "14",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "149980",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "13405",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "14",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "submission",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:50+00:00",
+            "UpdateTime": "2026-12-06T09:01:50+00:00",
+            "LastAccessTime": "2026-12-06T09:01:50+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "filing_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "period_of_report",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "date_of_orig_sub",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "no_securities_owned",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "not_subject_sec16",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "form3_holdings_reported",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "form4_trans_reported",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "document_type",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "issuercik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "issuername",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "issuertradingsymbol",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "remarks",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "aff10b5one",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "source_quarter",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "filing_date_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "period_of_report_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "date_of_orig_sub_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "no_securities_owned_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "not_subject_sec16_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "form3_holdings_reported_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "form4_trans_reported_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "aff10b5one_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "issuer_ticker_normalized",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "is_amendment",
+                        "Type": "boolean"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/submission/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "95609816",
+                    "objectCount": "21",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "4496561",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "43",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "95609816",
+                "objectCount": "21",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "4496561",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "43",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "submission_f47a4a0afec22603d8f563b20338e8b6",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:58+00:00",
+            "UpdateTime": "2026-12-06T09:01:59+00:00",
+            "LastAccessTime": "2026-12-06T09:01:59+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "filing_date",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "submissiontype",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "cik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "periodofreport",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_archive",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "filing_date_parsed",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "periodofreport_parsed",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "cik_normalized",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_13f/submission/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "11972798",
+                    "objectCount": "448",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "409685",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "56",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "11972798",
+                "objectCount": "448",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "409685",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "56",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "summarypage",
+            "DatabaseName": "tradesignal_silver",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:02:00+00:00",
+            "UpdateTime": "2026-12-06T09:02:00+00:00",
+            "LastAccessTime": "2026-12-06T09:02:00+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "accession_number",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "otherincludedmanagerscount",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "tableentrytotal",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "tablevaluetotal",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "isconfidentialomitted",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_archive",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "otherincludedmanagerscount_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "tableentrytotal_numeric",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "tablevaluetotal_numeric",
+                        "Type": "decimal(38,6)"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/silver/sec_13f/summarypage/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "13108214",
+                    "objectCount": "448",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                    "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                    "recordCount": "326126",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "87",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "source_year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "13108214",
+                "objectCount": "448",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Silver-Crawler",
+                "CRAWL_RUN_ID": "2244bbb7-37ad-44ce-86c5-891dd25775b2",
+                "recordCount": "326126",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "87",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        }
+    ]
+}

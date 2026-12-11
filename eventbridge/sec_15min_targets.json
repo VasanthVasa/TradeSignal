@@ -1,0 +1,9 @@
+{
+    "Targets": [
+        {
+            "Id": "TradeSignalDiscovery",
+            "Arn": "arn:aws:lambda:us-east-2:061945165695:function:TradeSignal-FilingDiscovery",
+            "Input": "{\"limit\": 500}"
+        }
+    ]
+}

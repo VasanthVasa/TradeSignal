@@ -1,0 +1,1696 @@
+{
+    "TableList": [
+        {
+            "Name": "combined_signals",
+            "DatabaseName": "tradesignal_gold",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:57+00:00",
+            "UpdateTime": "2026-12-06T09:01:58+00:00",
+            "LastAccessTime": "2026-12-06T09:01:58+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "event_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "purchase_filings",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "sale_filings",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "purchase_value",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "sale_value",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_session_id",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "purchase_filings_7_sessions",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "sale_filings_7_sessions",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "purchase_cluster",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "sale_cluster",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "increasing_managers",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "decreasing_managers",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "same_direction_purchase",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "same_direction_sale",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "stock_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_1d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stock_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_7d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stock_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_30d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stock_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_90d",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/gold/combined_signals/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "10770675",
+                    "objectCount": "14",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                    "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                    "recordCount": "126097",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "86",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "10770675",
+                "objectCount": "14",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                "recordCount": "126097",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "86",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "dashboard_aggregations",
+            "DatabaseName": "tradesignal_gold",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:58+00:00",
+            "UpdateTime": "2026-12-06T09:01:58+00:00",
+            "LastAccessTime": "2026-12-06T09:01:58+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "event_year",
+                        "Type": "int"
+                    },
+                    {
+                        "Name": "category",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "records",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "observations_1d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "mean_abnormal_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "stddev_abnormal_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "observations_7d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "mean_abnormal_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "stddev_abnormal_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "observations_30d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "mean_abnormal_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "stddev_abnormal_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "observations_90d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "mean_abnormal_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "stddev_abnormal_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "dataset",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/gold/dashboard_aggregations/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "166466",
+                    "objectCount": "32",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                    "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                    "recordCount": "140",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "215",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "166466",
+                "objectCount": "32",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                "recordCount": "140",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "215",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "insider_analytics",
+            "DatabaseName": "tradesignal_gold",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:53+00:00",
+            "UpdateTime": "2026-12-06T09:01:53+00:00",
+            "LastAccessTime": "2026-12-06T09:01:53+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "event_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "filing_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "issuer_cik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "accession",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "transaction_id",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "transaction_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "direction",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "transaction_value",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "form_type",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "eligibility",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stock_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_1d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stock_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_7d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stock_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_30d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stock_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_90d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "identity_status",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/gold/insider_analytics/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "109258873",
+                    "objectCount": "21",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                    "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                    "recordCount": "3278000",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "43",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "109258873",
+                "objectCount": "21",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                "recordCount": "3278000",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "43",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "insider_clusters",
+            "DatabaseName": "tradesignal_gold",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:56+00:00",
+            "UpdateTime": "2026-12-06T09:01:57+00:00",
+            "LastAccessTime": "2026-12-06T09:01:57+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "event_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "purchase_filings",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "sale_filings",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "purchase_value",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "sale_value",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_session_id",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "purchase_filings_7_sessions",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "sale_filings_7_sessions",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "purchase_cluster",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "sale_cluster",
+                        "Type": "boolean"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/gold/insider_clusters/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "11173868",
+                    "objectCount": "21",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                    "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                    "recordCount": "853860",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "15",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "11173868",
+                "objectCount": "21",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                "recordCount": "853860",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "15",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "institutional_holdings_changes",
+            "DatabaseName": "tradesignal_gold",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:55+00:00",
+            "UpdateTime": "2026-12-06T09:01:55+00:00",
+            "LastAccessTime": "2026-12-06T09:01:55+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "manager_cik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "report_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "filing_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "previous_report_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "current_shares",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "previous_shares",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "share_change",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "change_type",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/gold/institutional_holdings_changes/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "1729102822",
+                    "objectCount": "14",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                    "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                    "recordCount": "74438655",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "52",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "1729102822",
+                "objectCount": "14",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                "recordCount": "74438655",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "52",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "institutional_quarterly_positions",
+            "DatabaseName": "tradesignal_gold",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:54+00:00",
+            "UpdateTime": "2026-12-06T09:01:54+00:00",
+            "LastAccessTime": "2026-12-06T09:01:54+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "manager_cik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "report_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "filing_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "shares",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "holding_lines",
+                        "Type": "bigint"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/gold/institutional_quarterly_positions/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "830472261",
+                    "objectCount": "14",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                    "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                    "recordCount": "71617709",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "20",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "830472261",
+                "objectCount": "14",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                "recordCount": "71617709",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "20",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "institutional_return_analytics",
+            "DatabaseName": "tradesignal_gold",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:55+00:00",
+            "UpdateTime": "2026-12-06T09:01:56+00:00",
+            "LastAccessTime": "2026-12-06T09:01:56+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "event_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "filing_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "cusip",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "manager_cik",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "report_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "previous_report_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "current_shares",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "previous_shares",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "share_change",
+                        "Type": "decimal(38,6)"
+                    },
+                    {
+                        "Name": "change_type",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "identity_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stock_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_1d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stock_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_7d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stock_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_30d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "stock_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_90d",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/gold/institutional_return_analytics/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "2465507652",
+                    "objectCount": "14",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                    "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                    "recordCount": "74438655",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "87",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "2465507652",
+                "objectCount": "14",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                "recordCount": "74438655",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "87",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "market_returns",
+            "DatabaseName": "tradesignal_gold",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:52+00:00",
+            "UpdateTime": "2026-12-06T09:01:52+00:00",
+            "LastAccessTime": "2026-12-06T09:01:52+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "trade_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "market_close",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_session_id",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "previous_market_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "previous_market_close",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_daily_return",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "target_date_1d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_session_1d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "market_future_close_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "target_date_7d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_session_7d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "market_future_close_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "target_date_30d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_session_30d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "market_future_close_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "target_date_90d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_session_90d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "market_future_close_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_volatility_observations_20d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "market_volatility_20d",
+                        "Type": "double"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/gold/market_returns/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "683864",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                    "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                    "recordCount": "5477",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "159",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "683864",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                "recordCount": "5477",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "159",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "stock_return_coverage",
+            "DatabaseName": "tradesignal_gold",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:52+00:00",
+            "UpdateTime": "2026-12-06T09:01:52+00:00",
+            "LastAccessTime": "2026-12-06T09:01:52+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "year",
+                        "Type": "int"
+                    },
+                    {
+                        "Name": "price_records",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "unique_tickers",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "market_calendar_matched_records",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "stock_returns_1d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "abnormal_returns_1d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "missing_target_1d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "pending_horizon_1d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "stock_returns_7d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "abnormal_returns_7d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "missing_target_7d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "pending_horizon_7d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "stock_returns_30d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "abnormal_returns_30d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "missing_target_30d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "pending_horizon_30d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "stock_returns_90d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "abnormal_returns_90d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "missing_target_90d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "pending_horizon_90d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "coverage_percent_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "coverage_percent_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "coverage_percent_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "coverage_percent_90d",
+                        "Type": "double"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/gold/stock_return_coverage/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "9844",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                    "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                    "recordCount": "21",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "193",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "9844",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                "recordCount": "21",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "193",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "stock_returns",
+            "DatabaseName": "tradesignal_gold",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:50+00:00",
+            "UpdateTime": "2026-12-06T09:01:50+00:00",
+            "LastAccessTime": "2026-12-06T09:01:50+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "trade_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "ticker_raw",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "ticker",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "open_price",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "high_price",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "low_price",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "close",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "volume",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "open_interest",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "period",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "trade_time",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "exchange",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "security_category",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "source_file",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "market_session_id",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "market_close",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_daily_return",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "target_date_1d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_date_7d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_date_30d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_date_90d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_session_1d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "target_session_7d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "target_session_30d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "target_session_90d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "market_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "market_calendar_available",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "is_research_period",
+                        "Type": "boolean"
+                    },
+                    {
+                        "Name": "previous_session_close",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "daily_return",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "future_close_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "stock_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_1d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_1d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "future_close_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "stock_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_7d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_7d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "future_close_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "stock_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_30d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_30d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "future_close_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "stock_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "abnormal_return_90d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "return_status_90d",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "volatility_observations_20d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "volatility_20d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "annualized_volatility_20d",
+                        "Type": "double"
+                    },
+                    {
+                        "Name": "price_adjustment_status",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "return_method",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "return_unit",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/gold/stock_returns/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "4151225014",
+                    "objectCount": "5581",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                    "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                    "recordCount": "28380310",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "167",
+                    "partition_filtering.enabled": "true",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [
+                {
+                    "Name": "year",
+                    "Type": "string"
+                }
+            ],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "4151225014",
+                "objectCount": "5581",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                "recordCount": "28380310",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "167",
+                "partition_filtering.enabled": "true",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "1",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "trading_calendar",
+            "DatabaseName": "tradesignal_gold",
+            "Owner": "owner",
+            "CreateTime": "2026-12-06T09:01:52+00:00",
+            "UpdateTime": "2026-12-06T09:01:52+00:00",
+            "LastAccessTime": "2026-12-06T09:01:52+00:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "trade_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "market_session_id",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "previous_market_date",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_date_1d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_date_7d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_date_30d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_date_90d",
+                        "Type": "date"
+                    },
+                    {
+                        "Name": "target_session_1d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "target_session_7d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "target_session_30d",
+                        "Type": "bigint"
+                    },
+                    {
+                        "Name": "target_session_90d",
+                        "Type": "bigint"
+                    }
+                ],
+                "Location": "s3://tradesignal-data-lake-2026/gold/trading_calendar/",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {
+                    "sizeKey": "244236",
+                    "objectCount": "1",
+                    "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                    "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                    "recordCount": "5477",
+                    "CrawlerSchemaSerializerVersion": "1.0",
+                    "averageRecordSize": "63",
+                    "compressionType": "none",
+                    "CrawlerSchemaDeserializerVersion": "1.0",
+                    "classification": "parquet",
+                    "typeOfData": "file"
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "sizeKey": "244236",
+                "objectCount": "1",
+                "UPDATED_BY_CRAWLER": "TradeSignal-Gold-Crawler",
+                "CRAWL_RUN_ID": "a4cdf9b0-2608-4593-9bf6-154abc5b564c",
+                "recordCount": "5477",
+                "CrawlerSchemaSerializerVersion": "1.0",
+                "averageRecordSize": "63",
+                "compressionType": "none",
+                "CrawlerSchemaDeserializerVersion": "1.0",
+                "classification": "parquet",
+                "typeOfData": "file"
+            },
+            "CreatedBy": "arn:aws:sts::061945165695:assumed-role/AWSGlueServiceRole-TradeSignal/AWS-Crawler",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "061945165695",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        }
+    ]
+}

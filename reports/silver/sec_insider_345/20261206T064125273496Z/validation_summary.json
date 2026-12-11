@@ -1,0 +1,597 @@
+{
+  "run_id": "20261206T064125273496Z",
+  "job_name": "TradeSignal-Silver-InsiderTransactions",
+  "status": "PASSED_WITH_WARNINGS",
+  "spark_version": "3.5.4-amzn-0",
+  "source_path": "s3://tradesignal-data-lake-2026/temp/sec_insider_345/",
+  "silver_path": "s3://tradesignal-data-lake-2026/silver/sec_insider_345/",
+  "enriched_path": "s3://tradesignal-data-lake-2026/silver/insider_transactions/",
+  "quarantine_path": "s3://tradesignal-data-lake-2026/quarantine/sec_insider_345/20261206T064125273496Z/",
+  "tables": {
+    "SUBMISSION": {
+      "source_files": 83,
+      "source_bytes": 475653687,
+      "source_rows": 4496561,
+      "quarantined_rows": 0,
+      "silver_output_rows": 4496561,
+      "conversion_failures": {
+        "FILING_DATE_conversion_failures": 0,
+        "PERIOD_OF_REPORT_conversion_failures": 0,
+        "DATE_OF_ORIG_SUB_conversion_failures": 0,
+        "NO_SECURITIES_OWNED_conversion_failures": 0,
+        "NOT_SUBJECT_SEC16_conversion_failures": 0,
+        "FORM3_HOLDINGS_REPORTED_conversion_failures": 0,
+        "FORM4_TRANS_REPORTED_conversion_failures": 0,
+        "AFF10B5ONE_conversion_failures": 0
+      },
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 21,
+        "bytes": 95609816,
+        "gib": 0.089
+      },
+      "execution_minutes": 1.04
+    },
+    "REPORTINGOWNER": {
+      "source_files": 83,
+      "source_bytes": 679141097,
+      "source_rows": 4874337,
+      "quarantined_rows": 0,
+      "silver_output_rows": 4874337,
+      "conversion_failures": {},
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 21,
+        "bytes": 159222752,
+        "gib": 0.1483
+      },
+      "execution_minutes": 0.4
+    },
+    "NONDERIV_TRANS": {
+      "source_files": 83,
+      "source_bytes": 816795034,
+      "source_rows": 7353719,
+      "quarantined_rows": 0,
+      "silver_output_rows": 7353719,
+      "conversion_failures": {
+        "TRANS_DATE_conversion_failures": 0,
+        "DEEMED_EXECUTION_DATE_conversion_failures": 0,
+        "EQUITY_SWAP_INVOLVED_conversion_failures": 0,
+        "TRANS_SHARES_conversion_failures": 0,
+        "TRANS_PRICEPERSHARE_conversion_failures": 0,
+        "SHRS_OWND_FOLWNG_TRANS_conversion_failures": 0,
+        "VALU_OWND_FOLWNG_TRANS_conversion_failures": 0
+      },
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 21,
+        "bytes": 302894645,
+        "gib": 0.2821
+      },
+      "execution_minutes": 0.83
+    },
+    "NONDERIV_HOLDING": {
+      "source_files": 83,
+      "source_bytes": 194247755,
+      "source_rows": 2407604,
+      "quarantined_rows": 0,
+      "silver_output_rows": 2407604,
+      "conversion_failures": {
+        "SHRS_OWND_FOLWNG_TRANS_conversion_failures": 0,
+        "VALU_OWND_FOLWNG_TRANS_conversion_failures": 0
+      },
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 21,
+        "bytes": 59292395,
+        "gib": 0.0552
+      },
+      "execution_minutes": 0.22
+    },
+    "DERIV_TRANS": {
+      "source_files": 83,
+      "source_bytes": 458334827,
+      "source_rows": 2757824,
+      "quarantined_rows": 0,
+      "silver_output_rows": 2757824,
+      "conversion_failures": {
+        "CONV_EXERCISE_PRICE_conversion_failures": 0,
+        "TRANS_DATE_conversion_failures": 0,
+        "DEEMED_EXECUTION_DATE_conversion_failures": 0,
+        "EQUITY_SWAP_INVOLVED_conversion_failures": 0,
+        "TRANS_SHARES_conversion_failures": 0,
+        "TRANS_TOTAL_VALUE_conversion_failures": 0,
+        "TRANS_PRICEPERSHARE_conversion_failures": 0,
+        "EXCERCISE_DATE_conversion_failures": 0,
+        "EXPIRATION_DATE_conversion_failures": 0,
+        "UNDLYNG_SEC_SHARES_conversion_failures": 0,
+        "UNDLYNG_SEC_VALUE_conversion_failures": 0,
+        "SHRS_OWND_FOLWNG_TRANS_conversion_failures": 0,
+        "VALU_OWND_FOLWNG_TRANS_conversion_failures": 0
+      },
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 21,
+        "bytes": 147960617,
+        "gib": 0.1378
+      },
+      "execution_minutes": 0.58
+    },
+    "DERIV_HOLDING": {
+      "source_files": 83,
+      "source_bytes": 230414065,
+      "source_rows": 1761313,
+      "quarantined_rows": 0,
+      "silver_output_rows": 1761313,
+      "conversion_failures": {
+        "CONV_EXERCISE_PRICE_conversion_failures": 0,
+        "EXERCISE_DATE_conversion_failures": 0,
+        "EXPIRATION_DATE_conversion_failures": 0,
+        "UNDLYNG_SEC_SHARES_conversion_failures": 0,
+        "UNDLYNG_SEC_VALUE_conversion_failures": 0,
+        "SHRS_OWND_FOLWNG_TRANS_conversion_failures": 0,
+        "VALU_OWND_FOLWNG_TRANS_conversion_failures": 0
+      },
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 21,
+        "bytes": 59790301,
+        "gib": 0.0557
+      },
+      "execution_minutes": 0.3
+    },
+    "FOOTNOTES": {
+      "source_files": 83,
+      "source_bytes": 2385930294,
+      "source_rows": 9493188,
+      "quarantined_rows": 0,
+      "silver_output_rows": 9493188,
+      "conversion_failures": {},
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 21,
+        "bytes": 564205626,
+        "gib": 0.5255
+      },
+      "execution_minutes": 0.42
+    },
+    "OWNER_SIGNATURE": {
+      "source_files": 83,
+      "source_bytes": 370423139,
+      "source_rows": 4793015,
+      "quarantined_rows": 0,
+      "silver_output_rows": 4793015,
+      "conversion_failures": {
+        "OWNERSIGNATUREDATE_conversion_failures": 0
+      },
+      "row_reconciliation": "PASSED",
+      "storage": {
+        "parquet_files": 21,
+        "bytes": 109659950,
+        "gib": 0.1021
+      },
+      "execution_minutes": 0.22
+    }
+  },
+  "warnings": [
+    "Some transaction dates occur after filing dates"
+  ],
+  "source_inventory": {
+    "expected_archives": 83,
+    "validated_archives": 83,
+    "expected_tsv_files": 664,
+    "validated_tsv_files": 664,
+    "source_bytes": 5610939898,
+    "source_gib": 5.2256,
+    "status": "PASSED"
+  },
+  "execution_minutes": 5.98,
+  "overall_reconciliation": {
+    "source_rows": 37937561,
+    "silver_table_rows": 37937561,
+    "quarantined_rows": 0,
+    "status": "PASSED"
+  },
+  "schema_evolution": {
+    "table": "SUBMISSION",
+    "historical_schema_columns": 13,
+    "recent_schema_columns": 14,
+    "historical_archives": 68,
+    "recent_archives": 15,
+    "new_column": "AFF10B5ONE",
+    "historical_missing_values": "NULL",
+    "alignment_method": "unionByName"
+  },
+  "enriched_transactions": {
+    "expected_transactions": 10111543,
+    "output_transactions": 10111543,
+    "join_reconciliation": "PASSED",
+    "conflicting_filing_keys": 0,
+    "statistics": {
+      "total_transactions": 10111543,
+      "unique_transaction_filings": 4096754,
+      "unique_issuer_ciks": 18191,
+      "unique_issuer_tickers": 23861,
+      "missing_filing_metadata": 0,
+      "conflicting_filing_transactions": 0,
+      "missing_reporting_owners": 0,
+      "multi_owner_transactions": 439079,
+      "purchase_sale_candidates": 3523731,
+      "analytics_candidates": 3494902,
+      "amended_filing_transactions": 219378,
+      "negative_filing_delay": 2886,
+      "earliest_filing_date": "2006-01-03",
+      "latest_filing_date": "2026-09-30",
+      "earliest_transaction_date": "0012-02-17",
+      "latest_transaction_date": "2047-06-07"
+    },
+    "storage": {
+      "parquet_files": 21,
+      "bytes": 546785210,
+      "gib": 0.5092
+    }
+  },
+  "transaction_code_statistics": [
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "A",
+      "count": 1263571
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "M",
+      "count": 1023082
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "D",
+      "count": 171335
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "J",
+      "count": 93744
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "C",
+      "count": 90530
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "P",
+      "count": 37536
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "X",
+      "count": 30176
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "S",
+      "count": 15377
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "G",
+      "count": 13268
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "F",
+      "count": 6670
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "I",
+      "count": 3957
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "U",
+      "count": 2961
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "H",
+      "count": 2208
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "E",
+      "count": 2072
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "O",
+      "count": 566
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "W",
+      "count": 293
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "L",
+      "count": 287
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": "Z",
+      "count": 175
+    },
+    {
+      "transaction_category": "DERIVATIVE",
+      "TRANS_CODE": null,
+      "count": 16
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "S",
+      "count": 2666067
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "A",
+      "count": 1265020
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "M",
+      "count": 972902
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "P",
+      "count": 867331
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "F",
+      "count": 831902
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "J",
+      "count": 261937
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "G",
+      "count": 190299
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "D",
+      "count": 147711
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "C",
+      "count": 80768
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "L",
+      "count": 20754
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "X",
+      "count": 19798
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "I",
+      "count": 12490
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "U",
+      "count": 11654
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "W",
+      "count": 2866
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "Z",
+      "count": 1610
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "O",
+      "count": 475
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "H",
+      "count": 66
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": "E",
+      "count": 57
+    },
+    {
+      "transaction_category": "NON_DERIVATIVE",
+      "TRANS_CODE": null,
+      "count": 12
+    }
+  ],
+  "form_statistics": [
+    {
+      "DOCUMENT_TYPE": "3",
+      "count": 335127
+    },
+    {
+      "DOCUMENT_TYPE": "3/A",
+      "count": 15919
+    },
+    {
+      "DOCUMENT_TYPE": "4",
+      "count": 3968344
+    },
+    {
+      "DOCUMENT_TYPE": "4/A",
+      "count": 100031
+    },
+    {
+      "DOCUMENT_TYPE": "5",
+      "count": 74689
+    },
+    {
+      "DOCUMENT_TYPE": "5/A",
+      "count": 2451
+    }
+  ],
+  "yearly_statistics": [
+    {
+      "source_year": 2006,
+      "transactions": 787325,
+      "purchase_sale_candidates": 394649,
+      "analytics_candidates": 392224
+    },
+    {
+      "source_year": 2007,
+      "transactions": 909597,
+      "purchase_sale_candidates": 518040,
+      "analytics_candidates": 515198
+    },
+    {
+      "source_year": 2008,
+      "transactions": 687219,
+      "purchase_sale_candidates": 368500,
+      "analytics_candidates": 366499
+    },
+    {
+      "source_year": 2009,
+      "transactions": 433008,
+      "purchase_sale_candidates": 159726,
+      "analytics_candidates": 157960
+    },
+    {
+      "source_year": 2010,
+      "transactions": 467208,
+      "purchase_sale_candidates": 157742,
+      "analytics_candidates": 156281
+    },
+    {
+      "source_year": 2011,
+      "transactions": 453963,
+      "purchase_sale_candidates": 143224,
+      "analytics_candidates": 141890
+    },
+    {
+      "source_year": 2012,
+      "transactions": 468160,
+      "purchase_sale_candidates": 141949,
+      "analytics_candidates": 140856
+    },
+    {
+      "source_year": 2013,
+      "transactions": 467697,
+      "purchase_sale_candidates": 132128,
+      "analytics_candidates": 131056
+    },
+    {
+      "source_year": 2014,
+      "transactions": 456591,
+      "purchase_sale_candidates": 129404,
+      "analytics_candidates": 128388
+    },
+    {
+      "source_year": 2015,
+      "transactions": 443218,
+      "purchase_sale_candidates": 122611,
+      "analytics_candidates": 120947
+    },
+    {
+      "source_year": 2016,
+      "transactions": 407662,
+      "purchase_sale_candidates": 106061,
+      "analytics_candidates": 104819
+    },
+    {
+      "source_year": 2017,
+      "transactions": 413639,
+      "purchase_sale_candidates": 106823,
+      "analytics_candidates": 105592
+    },
+    {
+      "source_year": 2018,
+      "transactions": 427387,
+      "purchase_sale_candidates": 122600,
+      "analytics_candidates": 121376
+    },
+    {
+      "source_year": 2019,
+      "transactions": 410655,
+      "purchase_sale_candidates": 114127,
+      "analytics_candidates": 112980
+    },
+    {
+      "source_year": 2020,
+      "transactions": 430379,
+      "purchase_sale_candidates": 125073,
+      "analytics_candidates": 124113
+    },
+    {
+      "source_year": 2021,
+      "transactions": 508320,
+      "purchase_sale_candidates": 161255,
+      "analytics_candidates": 160436
+    },
+    {
+      "source_year": 2022,
+      "transactions": 407747,
+      "purchase_sale_candidates": 107199,
+      "analytics_candidates": 106445
+    },
+    {
+      "source_year": 2023,
+      "transactions": 400064,
+      "purchase_sale_candidates": 99337,
+      "analytics_candidates": 96585
+    },
+    {
+      "source_year": 2024,
+      "transactions": 411461,
+      "purchase_sale_candidates": 115399,
+      "analytics_candidates": 114434
+    },
+    {
+      "source_year": 2025,
+      "transactions": 390812,
+      "purchase_sale_candidates": 105764,
+      "analytics_candidates": 105194
+    },
+    {
+      "source_year": 2026,
+      "transactions": 329431,
+      "purchase_sale_candidates": 92120,
+      "analytics_candidates": 91629
+    }
+  ],
+  "silver_storage": {
+    "parquet_files": 168,
+    "bytes": 1498636102,
+    "gib": 1.3957,
+    "raw_to_curated_size_ratio": 3.744,
+    "compression": "snappy",
+    "partition_column": "source_year"
+  },
+  "limitations": [
+    "Filing acceptance timestamps are not available in the supplied submission schema.",
+    "Historical ticker identity has not been validated against market prices.",
+    "Original and amended filings are preserved. Amendment reconciliation remains a Gold-layer task.",
+    "Purchase and sale codes may represent open-market or private transactions.",
+    "Transaction value is calculated from reported shares and price, not verified cash proceeds.",
+    "Source record counts are based on parsed TSV records, not an independent physical row count.",
+    "Analytics candidates are preliminary and not finalized investment signals."
+  ]
+}

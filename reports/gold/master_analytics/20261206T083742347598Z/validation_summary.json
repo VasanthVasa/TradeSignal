@@ -1,0 +1,126 @@
+{
+  "run_id": "20261206T083742347598Z",
+  "version": "master-v1.1",
+  "status": "PASSED_WITH_WARNINGS",
+  "stages": {
+    "01_insider": {
+      "version": "master-v1.0",
+      "inputs": {
+        "silver/insider_transactions/": "afd8b6f96c05e67afbfba071b37960bb8c4a41f31db79a9b2524b1585338c604",
+        "silver/sec_insider_345/submission/": "fd61bf578764553b57d5fb005928533d6b204b8933638d4c9270b0cebad9d0b4",
+        "gold/stock_returns/": "4921ab92d5e1fe0a9a8bb4d1259347a32d075907e74160c4642e750445f4a0ac",
+        "gold/trading_calendar/": "fb0f39933be352bce642e32d66baca679922af64db86239011e97cfacb77727d"
+      },
+      "outputs": {
+        "gold/insider_analytics/": "66744dbb1d64f0dd5e4668f64f863904d893c918d89bc271a57b2fe442a36a46"
+      },
+      "metrics": {
+        "source_rows": 10111543,
+        "eligibility": {
+          "NOT_CANDIDATE": 6616641,
+          "AMENDMENT_EXCLUDED": 216896,
+          "ELIGIBLE": 3278000,
+          "DATE_EXCLUDED": 6
+        },
+        "output_rows": 3278000,
+        "eligible_duplicates_or_conflicts_removed": 0
+      },
+      "execution": "REUSED"
+    },
+    "02_institutional": {
+      "version": "master-v1.1",
+      "inputs": {
+        "silver/institutional_holdings/": "c4aaa3e5caad1ec85cdf95d1b29aba198df783486820f3bcc3896d42316d8e36"
+      },
+      "outputs": {
+        "gold/institutional_quarterly_positions/": "84936b4143230f12c091e3332ea77bfb96df7e31958b917999d4f672ef0c1cb1",
+        "gold/institutional_holdings_changes/": "95753b39e9572e68aa9ef5dc6408caf67e9ed798e4e48ad7403b2652a2116e26"
+      },
+      "metrics": {
+        "source_rows": 124012468,
+        "quarterly_positions": 71617709,
+        "quarterly_changes": 74438655,
+        "change_counts": {
+          "INCREASED": 23267519,
+          "EXITED": 8118475,
+          "REDUCED": 22029362,
+          "UNCHANGED": 12214496,
+          "NEW": 8808803
+        }
+      },
+      "execution": "COMPLETED"
+    },
+    "03_institutional_returns": {
+      "version": "master-v1.1",
+      "inputs": {
+        "gold/institutional_holdings_changes/": "95753b39e9572e68aa9ef5dc6408caf67e9ed798e4e48ad7403b2652a2116e26",
+        "silver/reference_data/cusip_provisional_price_mapping/": "e62debe8be388f7d5096c7ec7389026bac2e839ab1895eb655331e70d996ab07",
+        "gold/stock_returns/": "4921ab92d5e1fe0a9a8bb4d1259347a32d075907e74160c4642e750445f4a0ac",
+        "gold/trading_calendar/": "fb0f39933be352bce642e32d66baca679922af64db86239011e97cfacb77727d"
+      },
+      "outputs": {
+        "gold/institutional_return_analytics/": "2c45e93f7ed2e485ec9da175daa32562155d706fb699e565c515f8158acef367"
+      },
+      "metrics": {
+        "output_rows": 74438655,
+        "mapped_rows": 53147669
+      },
+      "execution": "COMPLETED"
+    },
+    "04_clusters": {
+      "version": "master-v1.1",
+      "inputs": {
+        "gold/insider_analytics/": "66744dbb1d64f0dd5e4668f64f863904d893c918d89bc271a57b2fe442a36a46",
+        "gold/trading_calendar/": "fb0f39933be352bce642e32d66baca679922af64db86239011e97cfacb77727d"
+      },
+      "outputs": {
+        "gold/insider_clusters/": "b381c3602ba9a3dac10b1fa6467443b66cda9752d39c079872fea69db52ec562"
+      },
+      "metrics": {
+        "output_rows": 853860
+      },
+      "execution": "COMPLETED"
+    },
+    "05_combined": {
+      "version": "master-v1.1",
+      "inputs": {
+        "gold/insider_clusters/": "b381c3602ba9a3dac10b1fa6467443b66cda9752d39c079872fea69db52ec562",
+        "gold/institutional_return_analytics/": "2c45e93f7ed2e485ec9da175daa32562155d706fb699e565c515f8158acef367",
+        "gold/stock_returns/": "4921ab92d5e1fe0a9a8bb4d1259347a32d075907e74160c4642e750445f4a0ac"
+      },
+      "outputs": {
+        "gold/combined_signals/": "8e5f694a8c7e4bdd4fc8da4043f807e40e7bd480a6965e5c9179be9c83b47405"
+      },
+      "metrics": {
+        "output_rows": 126097
+      },
+      "execution": "COMPLETED"
+    },
+    "06_dashboard": {
+      "version": "master-v1.1",
+      "inputs": {
+        "gold/insider_analytics/": "66744dbb1d64f0dd5e4668f64f863904d893c918d89bc271a57b2fe442a36a46",
+        "gold/institutional_return_analytics/": "2c45e93f7ed2e485ec9da175daa32562155d706fb699e565c515f8158acef367",
+        "gold/combined_signals/": "8e5f694a8c7e4bdd4fc8da4043f807e40e7bd480a6965e5c9179be9c83b47405"
+      },
+      "outputs": {
+        "gold/dashboard_aggregations/": "0d7ad0900eaf7459c8732de5e30378f1eb6d05369f60d7975890a61016013641"
+      },
+      "metrics": {
+        "output_rows": 140
+      },
+      "execution": "COMPLETED"
+    }
+  },
+  "limitations": [
+    "Historical security identity and price adjustment unverified",
+    "Original insider filings only; amended filings and original filings with identifiable amendments excluded conservatively",
+    "Institutional manager-quarter groups with amendments or multiple original reports excluded",
+    "Institutional exits require an eligible consecutive manager report; no missing filing treated as exit",
+    "13F share changes not adjusted for splits; value units not used for change classification",
+    "Filing date only: baseline is next observed SPY session close",
+    "Combined signals are same-session co-occurrences, not causal or predictive evidence",
+    "Sector analysis unavailable without validated sector reference"
+  ],
+  "execution_minutes": 6.7
+}
