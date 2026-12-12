@@ -1,0 +1,1 @@
+MSCK REPAIR TABLE tradesignal_benchmarks.benchmark_partitioned
